@@ -41,18 +41,18 @@ Total: **43,544** lines of code across **576** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 127 · **Merged PRs**: 209 · **Open PRs**: 3 · **Closed issues**: 293 · **Open issues**: 110 · **Commits**: 3791
+- **Releases**: 127 · **Merged PRs**: 209 · **Open PRs**: 4 · **Closed issues**: 293 · **Open issues**: 110 · **Commits**: 3791
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 5 | 1 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 5 | 5 |
-| last180d | 2026-06-11 | 3 | 1 | 0 | 3 | 7 | 158 |
-| 360d | 2025-12-13 | 4 | 11 | 0 | 7 | 7 | 211 |
-| last720d | 2024-12-18 | 17 | 53 | 3 | 37 | 14 | 740 |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 5 | 1 |
+| 90d | 2026-09-10 | 0 | 0 | 1 | 0 | 5 | 5 |
+| last180d | 2026-06-12 | 3 | 1 | 1 | 3 | 7 | 158 |
+| 360d | 2025-12-14 | 4 | 11 | 1 | 7 | 7 | 211 |
+| last720d | 2024-12-19 | 17 | 53 | 4 | 37 | 14 | 740 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for kobweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:16:41Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:28:25Z._
