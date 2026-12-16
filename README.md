@@ -47,12 +47,12 @@ Total: **43,544** lines of code across **576** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 0 | 0 | 5 | 0 |
-| last60d | 2026-10-16 | 0 | 1 | 0 | 1 | 6 | 1 |
-| 90d | 2026-09-16 | 0 | 1 | 0 | 1 | 6 | 1 |
-| last180d | 2026-06-18 | 3 | 2 | 0 | 4 | 8 | 136 |
-| 360d | 2025-12-20 | 4 | 10 | 0 | 8 | 8 | 211 |
-| last720d | 2024-12-25 | 17 | 54 | 3 | 35 | 15 | 724 |
+| 30d | 2026-11-16 | 0 | 1 | 0 | 0 | 5 | 0 |
+| last60d | 2026-10-17 | 0 | 1 | 0 | 1 | 6 | 1 |
+| 90d | 2026-09-17 | 0 | 1 | 0 | 1 | 6 | 1 |
+| last180d | 2026-06-19 | 3 | 2 | 0 | 4 | 8 | 136 |
+| 360d | 2025-12-21 | 4 | 10 | 0 | 8 | 8 | 211 |
+| last720d | 2024-12-26 | 17 | 54 | 3 | 34 | 15 | 721 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for kobweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:52:45Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:11:47Z._
