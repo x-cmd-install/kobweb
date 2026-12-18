@@ -14,15 +14,15 @@ x install kobweb
 
 ## Code insight
 
-Total: **43,544** lines of code across **576** files in the top 5 languages.
+Total: **55,712** lines of code across **709** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Kotlin | 41,039 | 12,652 | 7,401 | 568 |
-| Json | 1,998 | 0 | 0 | 2 |
-| Sh | 210 | 238 | 52 | 2 |
-| Batch | 137 | 0 | 39 | 2 |
-| Toml | 106 | 1 | 5 | 2 |
+| Kotlin | 52,741 | 14,580 | 8,737 | 701 |
+| Json | 2,453 | 0 | 0 | 2 |
+| Sh | 206 | 238 | 52 | 2 |
+| Batch | 146 | 40 | 38 | 2 |
+| Toml | 112 | 1 | 5 | 2 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **43,544** lines of code across **576** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.25.1` (2026-08-19)
-- **Last commit**: 2026-10-27
+- **Latest**: `v0.26.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 2,257 · **Forks**: 97 · **Open issues**: 405 · **Contributors**: 32
+- **Stars**: 2,257 · **Forks**: 96 · **Open issues**: 405 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 127 · **Merged PRs**: 210 · **Open PRs**: 3 · **Closed issues**: 294 · **Open issues**: 111 · **Commits**: 3791
+- **Releases**: 128 · **Merged PRs**: 210 · **Open PRs**: 3 · **Closed issues**: 294 · **Open issues**: 111 · **Commits**: 4066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 1 | 0 | 0 | 5 | 0 |
-| last60d | 2026-10-17 | 0 | 1 | 0 | 1 | 6 | 1 |
-| 90d | 2026-09-17 | 0 | 1 | 0 | 1 | 6 | 1 |
-| last180d | 2026-06-19 | 3 | 2 | 0 | 4 | 8 | 136 |
-| 360d | 2025-12-21 | 4 | 10 | 0 | 8 | 8 | 211 |
-| last720d | 2024-12-26 | 17 | 54 | 3 | 34 | 15 | 721 |
+| 30d | 2026-11-18 | 1 | 1 | 0 | 0 | 5 | 101 |
+| last60d | 2026-10-19 | 1 | 1 | 0 | 1 | 6 | 250 |
+| 90d | 2026-09-19 | 1 | 1 | 0 | 1 | 6 | 268 |
+| last180d | 2026-06-21 | 4 | 2 | 0 | 4 | 8 | 411 |
+| 360d | 2025-12-23 | 5 | 10 | 0 | 8 | 8 | 486 |
+| last720d | 2024-12-28 | 18 | 54 | 3 | 34 | 15 | 996 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for kobweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:11:47Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:00:50Z._
