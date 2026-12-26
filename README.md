@@ -37,7 +37,7 @@ Total: **55,712** lines of code across **709** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,257 · **Forks**: 96 · **Open issues**: 405 · **Contributors**: 33
+- **Stars**: 2,256 · **Forks**: 96 · **Open issues**: 405 · **Contributors**: 33
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **55,712** lines of code across **709** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 0 | 0 | 6 | 73 |
-| last60d | 2026-10-26 | 1 | 1 | 0 | 1 | 7 | 223 |
-| 90d | 2026-09-26 | 1 | 1 | 0 | 1 | 7 | 268 |
-| last180d | 2026-06-28 | 4 | 2 | 0 | 4 | 9 | 396 |
-| 360d | 2025-12-30 | 5 | 10 | 0 | 8 | 9 | 486 |
-| last720d | 2025-01-04 | 18 | 54 | 3 | 34 | 16 | 969 |
+| 30d | 2026-11-26 | 1 | 1 | 0 | 0 | 6 | 73 |
+| last60d | 2026-10-27 | 1 | 1 | 0 | 1 | 7 | 223 |
+| 90d | 2026-09-27 | 1 | 1 | 0 | 1 | 7 | 268 |
+| last180d | 2026-06-29 | 4 | 2 | 0 | 4 | 9 | 396 |
+| 360d | 2025-12-31 | 5 | 10 | 0 | 8 | 9 | 486 |
+| last720d | 2025-01-05 | 18 | 54 | 3 | 34 | 16 | 967 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for kobweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:20:52Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:55:01Z._
