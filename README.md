@@ -47,16 +47,12 @@ Total: **55,712** lines of code across **709** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 1 | 0 | 0 | 3 | 73 |
-| last60d | 2026-10-28 | 1 | 1 | 0 | 1 | 7 | 223 |
-| 90d | 2026-09-28 | 1 | 1 | 0 | 1 | 7 | 268 |
-| last180d | 2026-06-30 | 4 | 2 | 0 | 4 | 9 | 396 |
-| 360d | 2026-01-01 | 5 | 10 | 0 | 8 | 9 | 486 |
-| last720d | 2025-01-06 | 18 | 54 | 3 | 33 | 16 | 967 |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/kobweb). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+| 30d | 2026-11-28 | 1 | 1 | 0 | 0 | 3 | 68 |
+| last60d | 2026-10-29 | 1 | 1 | 0 | 1 | 7 | 211 |
+| 90d | 2026-09-29 | 1 | 1 | 0 | 1 | 7 | 268 |
+| last180d | 2026-07-01 | 4 | 2 | 0 | 4 | 9 | 349 |
+| 360d | 2026-01-02 | 5 | 10 | 0 | 8 | 9 | 486 |
+| last720d | 2025-01-07 | 18 | 54 | 3 | 33 | 16 | 967 |
 
 ## Improve this data
 
@@ -67,4 +63,4 @@ Install metadata for kobweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:39:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:44Z._
