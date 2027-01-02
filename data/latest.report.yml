@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.26.0"
   latestRelease: "v0.26.0"
   latestPrerelease: "v0.13.7"
-  collectedAt: 2027-01-01T07:55:57Z
+  collectedAt: 2027-01-02T07:30:15Z
 timeline:
   created: 2021-07-24
   lastCommit: 2026-12-17
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-12-17
   lastPrerelease: 2023-07-02
 popularity:
-  star: 2256
+  star: 2255
   watcher: 21
-  fork: 97
+  fork: 98
   release: 128
   contributor: 33
-  pullRequest: 281
-  issue: 405
+  pullRequest: 282
+  issue: 406
 language:
   Kotlin: 2996130
   CSS: 508
 totalBytes: 2996638
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 1
-    openPR: 0
-    closedIssue: 0
-    openIssue: 3
-    commit: 68
-  last60d:
-    since: 2026-11-02
-    release: 1
-    mergedPR: 1
-    openPR: 0
-    closedIssue: 1
-    openIssue: 7
-    commit: 211
-  last90d:
-    since: 2026-10-03
-    release: 1
-    mergedPR: 1
-    openPR: 0
-    closedIssue: 1
-    openIssue: 7
-    commit: 268
-  last180d:
-    since: 2026-07-05
-    release: 3
     mergedPR: 2
     openPR: 0
+    closedIssue: 0
+    openIssue: 4
+    commit: 68
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 1
+    openIssue: 8
+    commit: 211
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 1
+    openIssue: 8
+    commit: 268
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 3
+    openPR: 0
     closedIssue: 4
-    openIssue: 9
+    openIssue: 10
     commit: 349
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 5
-    mergedPR: 10
+    mergedPR: 11
     openPR: 0
     closedIssue: 8
-    openIssue: 9
+    openIssue: 10
     commit: 486
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 16
-    mergedPR: 54
+    mergedPR: 55
     openPR: 3
-    closedIssue: 32
-    openIssue: 16
-    commit: 957
+    closedIssue: 31
+    openIssue: 17
+    commit: 956
 total:
   release: 128
-  mergedPR: 210
+  mergedPR: 211
   openPR: 3
   closedIssue: 294
-  openIssue: 111
+  openIssue: 112
   commit: 4066
 ---
 path: /home/runner/.x-repo/github.com/varabyte/kobweb
-collectedAt: 2027-01-01T07:55:59Z
+collectedAt: 2027-01-02T07:30:18Z
 loc:
   Kotlin:
     code: 52741
